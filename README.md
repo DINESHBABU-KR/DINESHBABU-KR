@@ -119,7 +119,25 @@ A backend engineering portfolio project demonstrating practical backend developm
 
 **Repository:** [nodejs-backend-api](https://github.com/DINESHBABU-KR/nodejs-backend-api)
 
-### 2. NFT Marketplace
+### 2. DeFi Staking Application
+
+**Solidity | React.js | Ethers.js | Hardhat | OpenZeppelin | ERC-20 | DeFi**
+
+A decentralized staking application that allows users to stake ERC-20 tokens and earn rewards through smart contracts.
+
+- Developed Solidity smart contracts for ERC-20 token staking and reward distribution.
+- Implemented staking and unstaking functionality.
+- Integrated reward token minting and distribution mechanisms.
+- Used OpenZeppelin contracts for secure ERC-20 token implementation and access control.
+- Implemented owner-based access control for administrative functions.
+- Integrated smart contracts with the React frontend using Ethers.js.
+- Built a frontend interface to interact with staking smart contracts and manage staking activities.
+
+**Live Demo:** [DeFi Staking App](https://defiapp-olive.vercel.app/)
+
+**GitHub Repository:** [DeFi-Staking-App](https://github.com/DINESHBABU-KR/DeFi-Staking-App)
+
+### 3. NFT Marketplace
 
 **Solidity | Node.js | React.js | Ethereum | Polygon | BSC | TRON**
 
@@ -130,7 +148,7 @@ A backend engineering portfolio project demonstrating practical backend developm
 
 **Repository:** [Token Vesting App](https://github.com/DINESHBABU-KR/Token_vesting_app)
 
-### 3. Blockchain-Based E-Commerce
+### 4. Blockchain-Based E-Commerce
 
 **Solidity | Node.js | React.js | Ethereum | Polygon | BSC | TRON**
 
@@ -139,7 +157,7 @@ A backend engineering portfolio project demonstrating practical backend developm
 - Connected smart contract functionality with backend services and frontend components.
 - Worked on product purchasing and blockchain transaction integration.
 
-### 4. IoT & NFC-Based Product Authentication
+### 5. IoT & NFC-Based Product Authentication
 
 **React PWA | Node.js | NFC | Solidity | NFTs**
 
@@ -148,7 +166,7 @@ A backend engineering portfolio project demonstrating practical backend developm
 - Connected physical product identification with backend APIs.
 - Integrated NFT ownership functionality for product authentication and ownership tracking.
 
-### 5. Triangular Arbitrage Trading Bot
+### 6. Triangular Arbitrage Trading Bot
 
 **Node.js | Binance API | MongoDB | Backend Automation**
 
@@ -159,7 +177,7 @@ A backend engineering portfolio project demonstrating practical backend developm
 - Integrated automated buy/sell limit order execution.
 - Implemented user-specific Binance API key management.
 
-### 6. Hybrid On-Chain Gaming Platform
+### 7. Hybrid On-Chain Gaming Platform
 
 **Node.js | MongoDB | Solidity | TRON | Rust | Solana Anchor**
 
@@ -169,7 +187,7 @@ A backend engineering portfolio project demonstrating practical backend developm
 - Used a commit-reveal mechanism to support game fairness.
 - Integrated blockchain transaction processing with backend game logic.
 
-### 7. Real-Time Chat & Multiplayer Gaming
+### 8. Real-Time Chat & Multiplayer Gaming
 
 **Node.js | Socket.IO | Redis | Redis Adapter**
 
